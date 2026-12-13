@@ -5,7 +5,7 @@ A mod for **Shotgun Cop Man** that makes the **"Game Speed"** option in Accessib
 For example, you can set the slider range to `200` (or even higher).
 
 ## How to install (⊙ > ⊙ )/
-1. Download [BepInEx](https://github.com/BepInEx/BepInEx/releases) — a utility for injecting DLL mods into Unity games.
+1. Download [BepInEx](https://github.com/BepInEx/BepInEx/releases) - a utility for injecting DLL mods into Unity games.
 2. Extract the BepInEx archive into the root folder of **Shotgun Cop Man** (where the `.exe` file is located).
 3. Download the [latest release](https://github.com/ihatezeldaii2/shotgun-cop-man-variable-timescale/releases) and extract its contents into `...\Shotgun Cop Man\BepInEx\plugins\`.
 4. Run the game!
