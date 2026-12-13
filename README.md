@@ -2,7 +2,7 @@
 
 ## Description (•ิ_•ิ)?
 A mod for **Shotgun Cop Man** that makes the **"Game Speed"** option in Accessibility customizable.  
-For example, you can set the slider range to `200` (or even higher).
+For example, you can set the slider range to 200 (or even higher).
 
 ## How to install (⊙ > ⊙ )/
 1. Download [BepInEx](https://github.com/BepInEx/BepInEx/releases) - a utility for injecting DLL mods into Unity games.
